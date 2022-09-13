@@ -35,7 +35,7 @@ Soovituslik on kasutada `Discordi` jooksvate küsimuste lahendamisel. Projekti t
 2. Tuletage meelde HTML-i, looge 2 erinevat `button`-it, mis muudavad mingisugust teksti üheks ja teiseks väärtuseks.
 3. Looge `input` väli ja printige näiteks konsooli välja ajalugu (ehk igal klahvi vajutusel oleks näha välja kogu teksti). Vihjena saab öelda, et võib kasutada näiteks `onchange` või `onkeyup` propertit ja funktsiooni tuleb edastada ka `event` ning printida saab siis `event.target.value`.
 
-## Kodutöö:
+## Kodutöö
 Ettevalmistusena järgmisteks tundideks on tarvis üle korrata kõikide tunni jooksul läbitud teemadega - korrata HTML syntax, propertid ja JS teemad (funktsioonid, return kasutamine, map/filter/reduce, spread syntax, object literals, key-value explicit ja shorthand viis).
 
 Kodutöö esitamist saab lugeda, kui olete kuhugi enda GH reposse näiteks `lessons/09-09-2022` kausta loonud `*.js` faili erineva eksperimenteerimiste ja proovimistega.
