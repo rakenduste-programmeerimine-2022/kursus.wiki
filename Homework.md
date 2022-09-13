@@ -17,7 +17,7 @@ Hädavajalik on eksperimenteerimine ja proovimine ning eksimine. Koodi kvaliteed
 
 Soovituslik on kasutada `Discordi` jooksvate küsimuste lahendamisel. Projekti tegemise faasis on Discordi kasutamine kohustuslik ( kirjalikud standupid).
 
-**👉 NB! Tundide jooksul on edaspidi vajalik kasutada kaamerat/mikrofoni küsimuste küsimisel. Kui pole kaamerat/mikrofoni, saab telefoniga liituda ja kasutada telefoni kaamerat/mikrofoni.**
+**👉 NB! Tundide jooksul on edaspidi vajalik kasutada kaamerat/mikrofoni küsimuste küsimisel ja vastamisel. Kui pole kaamerat/mikrofoni, saab telefoniga liituda ja kasutada telefoni kaamerat/mikrofoni.**
 
 ## Tunni ajal paigaldasime arvutisse:
 * [Node.js](https://nodejs.org/en/) _- Recommended for most users_
