@@ -1,3 +1,24 @@
+# 16.09.2022
+
+## Tunnis läbitud teemad:
+
+[Videosalvestus tunnist](https://zoom.us/rec/share/hMkgpafBaOzfQ5OnGB4gzZ1CqErWAGywnfChZsyktnbT3d-eqDBqz9ZU0XKqEA.ys8Bg6InFLQSTrDs)
+
+Parool on saadetud ÕIS-i kaudu.
+
+## Kodutöö:
+* Tutvuda Reacti enda doksi põhiliste kontseptsioonidega - [React Docs Main Concepts](https://reactjs.org/docs/hello-world.html). _Mingeid näited on klassidega, võite neid vaadelda ja püüda aru saada, et mis toimub ja kas saate juba aru nendest_
+* Teha tutvust Flexboxiga, kui pole veel tuttavad - [Flexbox CSS Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+### Luua enda 2 uut komponent kausta `src/components` ehk componentide kaust on vaja ise luua. Komponent ise tuleb suure algustähega nii fail kui ka funktsiooni defineerimisel. Importida need `App.js` faili ja kuvada enda komponendid.
+
+1. Mõtteks võib olla mingisugune arvutus, kus oleksid nupud `-1`, `+1`, `-100`, `+100` ehk need muudaksid state-is olevat numbrit. Kasutada useState-i ja luua 4 nuppu.
+2. Lisaks luua ka komponent, mis kuvab `input` elementi (kasutada MUI elementi, mitte HTML oma). Samuti kirjutades input elementi kuvaks value eraldi välja ehk kasutada `onChange` propi ja vihjeks võib öelda, et tuleb kasutada `event.target.value` -d, mida esimesel tunnil kordasime.
+
+* Lisaks tutvuda Reacti testimisega - [React Testing Library](https://testing-library.com/docs/react-testing-library/intro). Selleks, et paremini hakkaks välja tulema, proovige enda tehtud komponentidele kirjutada ka lihtsad testid.
+
+**👉 Tähtaeg 23.09.2021**
+
 # 09.09.2022
 
 ## Tunnis läbitud teemad:
