@@ -10,7 +10,9 @@ Parool on saadetud ÕIS-i kaudu.
 * Tutvuda Reacti enda doksi põhiliste kontseptsioonidega - [React Docs Main Concepts](https://reactjs.org/docs/hello-world.html). _Mingeid näited on klassidega, võite neid vaadelda ja püüda aru saada, et mis toimub ja kas saate juba aru nendest_
 * Teha tutvust Flexboxiga, kui pole veel tuttavad - [Flexbox CSS Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
-### Luua enda 2 uut komponent kausta `src/components` ehk componentide kaust on vaja ise luua. Komponent ise tuleb suure algustähega nii fail kui ka funktsiooni defineerimisel. Importida need `App.js` faili ja kuvada enda komponendid.
+### Luua enda 2 uut komponent kausta `src/components` ehk componentide kaust on vaja ise luua. 
+
+**Komponent ise tuleb suure algustähega nii fail kui ka funktsiooni defineerimisel. Importida need `App.js` faili ja kuvada enda komponendid.**
 
 1. Mõtteks võib olla mingisugune arvutus, kus oleksid nupud `-1`, `+1`, `-100`, `+100` ehk need muudaksid state-is olevat numbrit. Kasutada useState-i ja luua 4 nuppu.
 2. Lisaks luua ka komponent, mis kuvab `input` elementi (kasutada MUI elementi, mitte HTML oma). Samuti kirjutades input elementi kuvaks value eraldi välja ehk kasutada `onChange` propi ja vihjeks võib öelda, et tuleb kasutada `event.target.value` -d, mida esimesel tunnil kordasime.
