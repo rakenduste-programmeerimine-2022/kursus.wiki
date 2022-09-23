@@ -82,7 +82,7 @@ Ehk peale lisamist peaks välja nägema nii:
 2. Lihtsamad näited useEffectiga (näiteks muuta `document.title` -it, mis näidetega saate tutvuda ka tutorialites)
 
 ### **Paigaldada React Router**
-1. Paigaldada [React Router](https://reactrouter.com/en/main)
+1. Paigaldada [React Router](https://reactrouter.com/en/main) _- kasutada parem seda dokumentatsiooni, varajasem link oli v5 oma._
 2. Lisaks luua `No Match (404)` route
 3. Proovida läbi, kas erinevad route-id töötavad.
 
