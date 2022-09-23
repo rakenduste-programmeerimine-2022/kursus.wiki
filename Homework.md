@@ -6,6 +6,11 @@
 1. Kopeerida kõik 16.09 CRA failid uude folderisse ilma `node_modules` kaustata
 2. Luua uus kaust 23.09 kaustas nt `nimi-app` ja muuta ka `package.json` -is projekti nimi samaks
 3. Avada VSCode-iga ja kirjutada `npm i` terminalis (ehk npm install, ehk installeerime dependencid)
+4. `.gitignore` tõenäoliselt ei tule kaasa, kui teil pole näha hidden faile, siis lisage see fail ning minimaalselt lisage sinna järgmised read selleks, et `git`-il ei tekiks soov `node_modules` kausta GitHubi pushida.
+```
+# dependencies
+/node_modules
+```
 
 ### **ESLinter ja Prettieri paigaldamine**
 
