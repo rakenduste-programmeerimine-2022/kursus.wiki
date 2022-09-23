@@ -48,6 +48,18 @@ npm install --save-dev eslint-config-prettier eslint-plugin-prettier eslint pret
 "lint": "eslint .",
 "format": "prettier --write \"**/*.+(js|jsx|json|yml|yaml|css|md|vue)\""
 ```
+
+Ehk peale lisamist peaks välja nägema nii:
+```
+"scripts": {
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "test": "react-scripts test",
+  "eject": "react-scripts eject",
+  "lint": "eslint .",
+  "format": "prettier --write \"**/*.+(js|jsx|json|yml|yaml|css|md|vue)\""
+},
+```
 4. Nüüd saab huvipärast projekti kaustas jooksutada käsku `npm run lint` ja saada erroreid
 5. Installeerida `Prettier` VSCode extension
 6. Minna nt `App.js` faili ja vajutada `CMD + SHIFT + P` (mac) või windowsis `CTRL + SHIFT + P` ja kirjutada `Format Document With` ning valida `Prettier - Code formatter` (peaks tekkima `default` selle järele)
