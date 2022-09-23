@@ -46,8 +46,9 @@
 10. Nüüd jooksutada kogu projekti kaustas: `npm run format` ja seejärel uuesti `npm run lint` ja vaatama, kas on veel erroreid järgi
 
 ### Paigaldada lisa VSCode extensioneid
-1. Path Intellisense
+1. Path Intellisense (Christian Kohler)
 2. Auto Import (steoates)
+3. ES7+ React/Redux/React-Native snippets (dsznajder)
 
 ### **React side-effects part 1**
 1. Kasutame `useEffect`i ilma `dependency array`ta, tühja `dependency array`ga ja täidetud `dependency array`ga
