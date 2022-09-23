@@ -1,6 +1,6 @@
 # 23.09.2022
 
-## Tunnis läbitud teemad:
+## Tunnis läbitud teemad
 
 ### **Kopeerides luua tänase tunni CRA projekt**
 1. Kopeerida kõik 16.09 CRA failid uude folderisse ilma `node_modules` kaustata
@@ -82,6 +82,8 @@ Ehk peale lisamist peaks välja nägema nii:
 2. Lisaks luua `No Match (404)` route
 3. Proovida läbi, kas erinevad route-id töötavad.
 
+NB! Näiteid leiab siit: [React Router examples](https://reactrouter.com/en/main/start/examples)
+
 ### **Luua tunni jooksul MUI komponentidega leht**
 _NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI komponente ja `a` elemendi asemel React Routeri `Link` elementi_
 1. Kasutada ühist `Header`it igal pool, kus oleksid lingid erinevatele lehtedele (komponentidele)
@@ -104,15 +106,21 @@ NB! Seekord saame kasutada sisse ehitatud `fetch` funktsiooni, kuna see on ka n�
 ### Lisada prop validations ehk `PropTypes`
 * Selgitused ja näited leiab Reacti enda dokumentatsioonist: [Typechecking With PropTypes](https://reactjs.org/docs/typechecking-with-proptypes.html)
 
+## Kodutöö
+* Lõpetada kõik tunnitöö
+* Kindlasti vaja läbi teha kõik `CRUD` operatsioonid (`get`, `post`, `put`, `delete`) osas `React side-effects part 2`
+
+**👉 Tähtaeg 30.09.2021**
+
 # 16.09.2022
 
-## Tunnis läbitud teemad:
+## Tunnis läbitud teemad
 
 [Videosalvestus tunnist](https://zoom.us/rec/share/hMkgpafBaOzfQ5OnGB4gzZ1CqErWAGywnfChZsyktnbT3d-eqDBqz9ZU0XKqEA.ys8Bg6InFLQSTrDs)
 
 Parool on saadetud ÕIS-i kaudu.
 
-## Kodutöö:
+## Kodutöö
 * Tutvuda Reacti enda doksi põhiliste kontseptsioonidega - [React Docs Main Concepts](https://reactjs.org/docs/hello-world.html). _Mingeid näited on klassidega, võite neid vaadelda ja püüda aru saada, et mis toimub ja kas saate juba aru nendest_
 * Teha tutvust Flexboxiga, kui pole veel tuttavad - [Flexbox CSS Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
@@ -129,7 +137,7 @@ Parool on saadetud ÕIS-i kaudu.
 
 # 09.09.2022
 
-## Tunnis läbitud teemad:
+## Tunnis läbitud teemad
 
 Õpime tegema veebirakendust, milles kasutame frontendi tegemiseks Reacti, backendi tegemiseks NodeJS-i ja andmebaasiks tõenöoliselt MongoDB-d.
 Umbes pool kursust on rohkem iseseisev õppimine, erinevad teemad. Toimub sissejuhatus, kuid peamine rõhk on iseseisval tunni ajal töötamisel. Rõhk on dokumentatsiooni lugemise oskuse arendamisel, millega te kindlasti hakkate palju kokku puutuma, kui tööle lähete, ehk parem kohe juba tutvust teha.
