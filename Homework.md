@@ -73,15 +73,15 @@ Ehk peale lisamist peaks välja nägema nii:
 10. Nüüd jooksutada kogu projekti kaustas: `npm run format` ja seejärel uuesti `npm run lint` ja vaatama, kas on veel erroreid järgi
 
 ### Paigaldada lisa VSCode extensioneid
-1. Christian Kohler-i
+1. _Christian Kohler-i_
 ```
 Path Intellisense
 ```
-2. steoates-i
+2. _steoates-i_
 ```
 Auto Import
 ```
-3. dsznajder-i
+3. _dsznajder-i_
 ```
 ES7+ React/Redux/React-Native snippets
 ```
@@ -122,6 +122,12 @@ NB! Seekord saame kasutada sisse ehitatud `fetch` funktsiooni, kuna see on ka n�
 ## Kodutöö
 * Lõpetada kõik tunnitöö
 * Kindlasti vaja läbi teha kõik `CRUD` operatsioonid (`get`, `post`, `put`, `delete`) osas `React side-effects part 2`
+* Paigalda lisa VSCode extension MUI komponentide autoimportimiseks _vscodeshift_ poolt nimega
+```
+Material-UI Snippets
+```
+
+**Tutvuge iseseisvalt extensioni dokumentatsiooniga, et kuidas kasutada**
 
 **👉 Tähtaeg 30.09.2021**
 
