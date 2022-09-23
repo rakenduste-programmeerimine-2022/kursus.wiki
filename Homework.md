@@ -78,7 +78,7 @@ Ehk peale lisamist peaks välja nägema nii:
 2. Lihtsamad näited useEffectiga (näiteks muuta `document.title` -it, mis näidetega saate tutvuda ka tutorialites)
 
 ### **Paigaldada React Router**
-1. Paigaldada [React Router](https://v5.reactrouter.com/web/guides/quick-start) aadressil olevast õpetusest
+1. Paigaldada [React Router](https://reactrouter.com/en/main)
 2. Lisaks luua `No Match (404)` route
 3. Proovida läbi, kas erinevad route-id töötavad.
 
@@ -87,7 +87,8 @@ _NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI kom
 1. Kasutada ühist `Header`it igal pool, kus oleksid lingid erinevatele lehtedele (komponentidele)
 2. Kui teha komponente, teha neid eraldi `components` kausta, mida ise olete loonud
 3. Kui teha erienvaid täis lehekülgi, mis võivad sisaldada kompinente, teha eraldi `pages` kaust
-
+4. Luua lehed nagu: `main`, `leht, et kuvada mingisugust tabelit (listi)`, `contact form`, `user profile settings` (hiljem võib neid ka ümber teha ja taaskasutada, et kuvada järgmise punkti andmeid). Siis tõenäolielt vaja lisada juurde piltide kuvamise leht, postituste ja iga postituste juurde ka kommentaaride komponent ja kasutajate leht.
+ 
 ### **React side-effects part 2**
 _NB 1 `.then` asemel kasutage `async/await`, kui see pole tuttav, siis leidke enda jaoks sobiv materjal õppimiseks_
 
