@@ -70,6 +70,7 @@ _NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI kom
 1. Luua juba olemasoleva lehe disaini juurde lisalehed selleks, et kasutada ära kõiki [JSONPlaceholder](https://jsonplaceholder.typicode.com/) API endpointe
 2. `GET` endpointide puhul saab päringu paigaldada useEffecti, et teeks päringu komponendi esimesel renderdamisel, teiste endpointide puhul võib panna eraldi funktsioonidesse.
 3. Selleks, et koodi näha, saate tutvuda [JSONPlaceholder guide](https://jsonplaceholder.typicode.com/guide/)
+4. Selleks, et mitte saada GET-ga kõiki tulemusi, võib kasutada `paginationit` ehk näiteks `http://jsonplaceholder.typicode.com/photos?_page=0&_limit=10` kus `page` on leht ja `limit` on see, palju päringuid küsite. Rohkem informatsiooni on saadaval ka siit `README`-st: [JSON Server](https://github.com/typicode/json-server)
 NB! Seekord saame kasutada sisse ehitatud `fetch` funktsiooni, kuna see on ka näidetes kasutatav. Edaspidi tõenäoliselt kasutame `axios`-t, see veel kaalutlemisel.
 
 **Lisa: Esialgu võib luua käsitsi, kuid luua eraldi `loading`, `data` ja `error` `useState`-id. Enne fetchimist paigaldada `loading state` `true` väärtusesse, kui data käes, siis panna `loading state` `false` väärtusesse. `Errori` puhul kuvada error. Samuti renderdada loading komponent ja error komponent.**
