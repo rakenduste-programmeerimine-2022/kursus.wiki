@@ -35,8 +35,10 @@
 ```
 
 3. Lisada `package.json`-is skriptidesse juurde: 
-`"lint": "eslint .",`
-`"format": "prettier --write \"**/*.+(js|jsx|json|yml|yaml|css|md|vue)\""`
+```
+"lint": "eslint .",
+"format": "prettier --write \"**/*.+(js|jsx|json|yml|yaml|css|md|vue)\""
+```
 4. Nüüd saab huvipärast projekti kaustas jooksutada käsku `npm run lint` ja saada erroreid
 5. Installeerida `Prettier` VSCode extension
 6. Minna nt `App.js` faili ja vajutada `CMD + SHIFT + P` (mac) või windowsis `CTRL + SHIFT + P` ja kirjutada `Format Document With` ning valida `Prettier - Code formatter` (peaks tekkima `default` selle järele)
@@ -66,13 +68,17 @@ _NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI kom
 3. Kui teha erienvaid täis lehekülgi, mis võivad sisaldada kompinente, teha eraldi `pages` kaust
 
 ### **React side-effects part 2**
+_NB! `.then` asemel kasutage `async/await`, kui see pole tuttav, siis leidke enda jaoks sobiv materjal õppimiseks_
 1. Luua juba olemasoleva lehe disaini juurde lisalehed selleks, et kasutada ära kõiki [JSONPlaceholder](https://jsonplaceholder.typicode.com/) API endpointe
 2. `GET` endpointide puhul saab päringu paigaldada useEffecti, et teeks päringu komponendi esimesel renderdamisel, teiste endpointide puhul võib panna eraldi funktsioonidesse.
 3. Selleks, et koodi näha, saate tutvuda [JSONPlaceholder guide](https://jsonplaceholder.typicode.com/guide/)
 4. Selleks, et mitte saada GET-ga kõiki tulemusi, võib kasutada `paginationit` ehk näiteks `http://jsonplaceholder.typicode.com/photos?_page=0&_limit=10` kus `page` on leht ja `limit` on see, palju päringuid küsite. Rohkem informatsiooni on saadaval ka siit `README`-st: [JSON Server](https://github.com/typicode/json-server)
 NB! Seekord saame kasutada sisse ehitatud `fetch` funktsiooni, kuna see on ka näidetes kasutatav. Edaspidi tõenäoliselt kasutame `axios`-t, see veel kaalutlemisel.
 
-**Lisa: Esialgu võib luua käsitsi, kuid luua eraldi `loading`, `data` ja `error` `useState`-id. Enne fetchimist paigaldada `loading state` `true` väärtusesse, kui data käes, siis panna `loading state` `false` väärtusesse. `Errori` puhul kuvada error. Samuti renderdada loading komponent ja error komponent.**
+**Lisa: Luua eraldi `loading`, `data` ja `error` `useState`-id. Enne fetchimist paigaldada `loading state` `true` väärtusesse, kui data käes, siis panna `loading state` `false` väärtusesse. `Errori` puhul kuvada error. Samuti renderdada loading komponent ja error komponent.**
+
+### Lisada prop validations ehk `PropTypes`
+* Selgitused ja näited leiab Reacti enda dokumentatsioonist: [Typechecking With PropTypes](https://reactjs.org/docs/typechecking-with-proptypes.html)
 
 # 16.09.2022
 
