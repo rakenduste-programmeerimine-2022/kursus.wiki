@@ -2,6 +2,10 @@
 
 ## Tunnis läbitud teemad
 
+[Videosalvestus tunnist (23.09)](https://zoom.us/rec/share/Gg3lBnGTrM6zyqkrtsKgGkyUEwZ-EfiFtN8Yeip8A-2BsIKjSyJ0curllc6KEh1J.5A1N0OtwkmC-Cf4_)
+
+Parool on saadetud ÕIS-i kaudu.
+
 ### **Kopeerides luua tänase tunni CRA projekt**
 1. Kopeerida kõik 16.09 CRA failid uude folderisse ilma `node_modules` kaustata
 2. Luua uus kaust 23.09 kaustas nt `nimi-app` ja muuta ka `package.json` -is projekti nimi samaks
@@ -116,7 +120,7 @@ NB! Seekord saame kasutada sisse ehitatud `fetch` funktsiooni, kuna see on ka n�
 
 ## Tunnis läbitud teemad
 
-[Videosalvestus tunnist](https://zoom.us/rec/share/hMkgpafBaOzfQ5OnGB4gzZ1CqErWAGywnfChZsyktnbT3d-eqDBqz9ZU0XKqEA.ys8Bg6InFLQSTrDs)
+[Videosalvestus tunnist (16.09)](https://zoom.us/rec/share/hMkgpafBaOzfQ5OnGB4gzZ1CqErWAGywnfChZsyktnbT3d-eqDBqz9ZU0XKqEA.ys8Bg6InFLQSTrDs)
 
 Parool on saadetud ÕIS-i kaudu.
 
