@@ -43,7 +43,7 @@ npm install --save-dev eslint-config-prettier eslint-plugin-prettier eslint pret
 },
 ```
 
-3. Lisada `package.json`-is skriptidesse juurde: 
+3. Lisada `package.json`-is skriptidesse (`scripts`) juurde (lisaks olemasolevatele `start`, `build`, `test` ja `eject`): 
 ```
 "lint": "eslint .",
 "format": "prettier --write \"**/*.+(js|jsx|json|yml|yaml|css|md|vue)\""
