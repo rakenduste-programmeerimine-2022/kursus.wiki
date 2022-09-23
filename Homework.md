@@ -56,9 +56,8 @@
 
 ### **Paigaldada React Router**
 1. Paigaldada [React Router](https://v5.reactrouter.com/web/guides/quick-start) aadressil olevast õpetusest
-2. Kustutada `App.js` sisu ja luua sinna erinevad `route`-id (dokumentatsioon abiks)
-3. Lisaks luua `No Match (404)` route
-4. Proovida läbi, kas erinevad route-id töötavad.
+2. Lisaks luua `No Match (404)` route
+3. Proovida läbi, kas erinevad route-id töötavad.
 
 ### **Luua tunni jooksul MUI komponentidega leht**
 _NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI komponente_
@@ -74,9 +73,6 @@ _NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI kom
 NB! Seekord saame kasutada sisse ehitatud `fetch` funktsiooni, kuna see on ka näidetes kasutatav. Edaspidi tõenäoliselt kasutame `axios`-t, see veel kaalutlemisel.
 
 **Lisa: Esialgu võib luua käsitsi, kuid luua eraldi `loading`, `data` ja `error` `useState`-id. Enne fetchimist paigaldada `loading state` `true` väärtusesse, kui data käes, siis panna `loading state` `false` väärtusesse. `Errori` puhul kuvada error. Samuti renderdada loading komponent ja error komponent.**
-
-### Lisada prop validations ehk `PropTypes`
-* Selgitused ja näited leiab Reacti enda dokumentatsioonist: [Typechecking With PropTypes](https://reactjs.org/docs/typechecking-with-proptypes.html)
 
 # 16.09.2022
 
