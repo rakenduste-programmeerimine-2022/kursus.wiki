@@ -40,7 +40,7 @@ npm install --save-dev eslint-config-prettier eslint-plugin-prettier eslint pret
   "trailingComma": "none",
   "arrowParens": "avoid",
   "singleAttributePerLine": true
-}
+},
 ```
 
 3. Lisada `package.json`-is skriptidesse juurde: 
