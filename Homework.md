@@ -1,3 +1,74 @@
+# 23.09.2022
+
+## Tunnis läbitud teemad:
+
+### **Kopeerides luua tänase tunni CRA projekt**
+1. Kopeerida kõik 16.09 CRA failid uude folderisse ilma `node_modules` kaustata
+2. Luua uus kaust 23.09 kaustas nt `nimi-app` ja muuta ka `package.json` -is projekti nimi samaks
+3. Avada VSCode-iga ja kirjutada `npm i` terminalis (ehk npm install, ehk installeerime dependencid)
+
+### **ESLinter ja Prettieri paigaldamine**
+
+1. `npm install --save-dev eslint-config-prettier eslint-plugin-prettier eslint prettier` (--save-dev ehk -D ehk save as devDependency)
+2. Aru saada, mis reeglid need on ja lisada need `package.json` faili (saab ka eraldi failina, seekord valime package.json variandi)
+
+```
+"eslintConfig": {
+  "extends": [
+    "react-app",
+    "react-app/jest",
+    "plugin:prettier/recommended"
+  ]
+},
+"prettier": {
+  "semi": false,
+  "tabWidth": 2,
+  "printWidth": 80,
+  "singleQuote": false,
+  "jsxSingleQuote": false,
+  "bracketSpacing": true,
+  "bracketSameLine": false,
+  "trailingComma": "none",
+  "arrowParens": "avoid",
+  "singleAttributePerLine": true
+}
+```
+
+3. Lisada `package.json`-is skriptidesse juurde: 
+`"lint": "eslint .",`
+`"format": "prettier --write \"**/*.+(js|jsx|json|yml|yaml|css|md|vue)\""`
+4. Nüüd saab huvipärast projekti kaustas jooksutada käsku `npm run lint` ja saada erroreid
+5. Installeerida `Prettier` VSCode extension
+6. Minna nt `App.js` faili ja vajutada `CMD + SHIFT + P` (mac) või windowsis `CTRL + SHIFT + P` ja kirjutada `Format Document With` ning valida `Prettier - Code formatter` (peaks tekkima `default` selle järele)
+7. Nüüd kirjutades `npm run lint` peaks erroreid olema vähem
+8. Nüüd minna `Preferences` > `Settings` ja kirjutama `save` ning panema linnukese `Editor: Format On Save`
+9. Samuti seal samas alla skrollides leidab `Files: Auto Save` ning sealt valida näiteks `onFocusChange`
+10. Nüüd jooksutada kogu projekti kaustas: `npm run format` ja seejärel uuesti `npm run lint` ja vaatama, kas on veel erroreid järgi
+
+### **React side-effects part 1**
+1. Kasutame `useEffect`i ilma `dependency array`ta, tühja `dependency array`ga ja täidetud `dependency array`ga
+2. Lihtsamad näited useEffectiga (näiteks muuta `document.title` -it, mis näidetega saate tutvuda ka tutorialites)
+
+### **Paigaldada React Router**
+1. Paigaldada [React Router](https://v5.reactrouter.com/web/guides/quick-start) aadressil olevast õpetusest
+2. Kustutada `App.js` sisu ja luua sinna erinevad `route`-id (dokumentatsioon abiks)
+3. Lisaks luua `No Match (404)` route
+4. Proovida läbi, kas erinevad route-id töötavad.
+
+### **Luua tunni jooksul MUI komponentidega leht**
+_NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI komponente_
+1. Kasutada ühist `Header`it igal pool, kus oleksid lingid erinevatele lehtedele (komponentidele)
+2. Kui teha komponente, teha neid eraldi `components` kausta, mida ise olete loonud
+3. Kui teha erienvaid täis lehekülgi, mis võivad sisaldada kompinente, teha eraldi `pages` kaust
+
+### **React side-effects part 2**
+1. Luua juba olemasoleva lehe disaini juurde lisalehed selleks, et kasutada ära kõiki [JSONPlaceholder](https://jsonplaceholder.typicode.com/) API endpointe
+2. `GET` endpointide puhul saab päringu paigaldada useEffecti, et teeks päringu komponendi esimesel renderdamisel, teiste endpointide puhul võib panna eraldi funktsioonidesse.
+3. Selleks, et koodi näha, saate tutvuda [JSONPlaceholder guide](https://jsonplaceholder.typicode.com/guide/)
+NB! Seekord saame kasutada sisse ehitatud `fetch` funktsiooni, kuna see on ka näidetes kasutatav. Edaspidi tõenäoliselt kasutame `axios`-t, see veel kaalutlemisel.
+
+**Lisa: Esialgu võib luua käsitsi, kuid luua eraldi `loading`, `data` ja `error` `useState`-id. Enne fetchimist paigaldada `loading state` `true` väärtusesse, kui data käes, siis panna `loading state` `false` väärtusesse. `Errori` puhul kuvada error. Samuti renderdada loading komponent ja error komponent.**
+
 # 16.09.2022
 
 ## Tunnis läbitud teemad:
