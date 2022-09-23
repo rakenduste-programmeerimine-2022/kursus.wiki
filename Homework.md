@@ -45,6 +45,10 @@
 9. Samuti seal samas alla skrollides leidab `Files: Auto Save` ning sealt valida näiteks `onFocusChange`
 10. Nüüd jooksutada kogu projekti kaustas: `npm run format` ja seejärel uuesti `npm run lint` ja vaatama, kas on veel erroreid järgi
 
+### Paigaldada lisa VSCode extensioneid
+1. Path Intellisense
+2. Auto Import (steoates)
+
 ### **React side-effects part 1**
 1. Kasutame `useEffect`i ilma `dependency array`ta, tühja `dependency array`ga ja täidetud `dependency array`ga
 2. Lihtsamad näited useEffectiga (näiteks muuta `document.title` -it, mis näidetega saate tutvuda ka tutorialites)
@@ -68,6 +72,9 @@ _NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI kom
 NB! Seekord saame kasutada sisse ehitatud `fetch` funktsiooni, kuna see on ka näidetes kasutatav. Edaspidi tõenäoliselt kasutame `axios`-t, see veel kaalutlemisel.
 
 **Lisa: Esialgu võib luua käsitsi, kuid luua eraldi `loading`, `data` ja `error` `useState`-id. Enne fetchimist paigaldada `loading state` `true` väärtusesse, kui data käes, siis panna `loading state` `false` väärtusesse. `Errori` puhul kuvada error. Samuti renderdada loading komponent ja error komponent.**
+
+### Lisada prop validations ehk `PropTypes`
+* Selgitused ja näited leiab Reacti enda dokumentatsioonist: [Typechecking With PropTypes](https://reactjs.org/docs/typechecking-with-proptypes.html)
 
 # 16.09.2022
 
