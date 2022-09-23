@@ -71,7 +71,7 @@ npm install --save-dev eslint-config-prettier eslint-plugin-prettier eslint pret
 3. Proovida läbi, kas erinevad route-id töötavad.
 
 ### **Luua tunni jooksul MUI komponentidega leht**
-_NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI komponente_
+_NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI komponente ja `a` elemendi asemel React Routeri `Link` elementi_
 1. Kasutada ühist `Header`it igal pool, kus oleksid lingid erinevatele lehtedele (komponentidele)
 2. Kui teha komponente, teha neid eraldi `components` kausta, mida ise olete loonud
 3. Kui teha erienvaid täis lehekülgi, mis võivad sisaldada kompinente, teha eraldi `pages` kaust
