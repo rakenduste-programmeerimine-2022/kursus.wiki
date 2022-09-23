@@ -14,7 +14,11 @@
 
 ### **ESLinter ja Prettieri paigaldamine**
 
-1. `npm install --save-dev eslint-config-prettier eslint-plugin-prettier eslint prettier` (--save-dev ehk -D ehk save as devDependency)
+1. Installida vajalikud devDependencid juurde (--save-dev ehk -D ehk save as devDependency)
+```
+npm install --save-dev eslint-config-prettier eslint-plugin-prettier eslint prettier
+```
+
 2. Aru saada, mis reeglid need on ja lisada need `package.json` faili (saab ka eraldi failina, seekord valime package.json variandi)
 
 ```
