@@ -68,7 +68,9 @@ _NB! Mitte kasutada HTML elemente (div, p, a), vaid sellele vastanduvaid MUI kom
 3. Kui teha erienvaid täis lehekülgi, mis võivad sisaldada kompinente, teha eraldi `pages` kaust
 
 ### **React side-effects part 2**
-_NB! `.then` asemel kasutage `async/await`, kui see pole tuttav, siis leidke enda jaoks sobiv materjal õppimiseks_
+_NB 1 `.then` asemel kasutage `async/await`, kui see pole tuttav, siis leidke enda jaoks sobiv materjal õppimiseks_
+
+_NB 2 Kui olete aru saanud async/await -ist, siis fetchimisel on selle jaoks hea materjal siin: [How to Use Fetch with async/await](https://dmitripavlutin.com/javascript-fetch-async-await/)_
 1. Luua juba olemasoleva lehe disaini juurde lisalehed selleks, et kasutada ära kõiki [JSONPlaceholder](https://jsonplaceholder.typicode.com/) API endpointe
 2. `GET` endpointide puhul saab päringu paigaldada useEffecti, et teeks päringu komponendi esimesel renderdamisel, teiste endpointide puhul võib panna eraldi funktsioonidesse.
 3. Selleks, et koodi näha, saate tutvuda [JSONPlaceholder guide](https://jsonplaceholder.typicode.com/guide/)
