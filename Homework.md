@@ -1,3 +1,34 @@
+# 30.09.2022
+
+## Tunnis läbitud teemad
+
+‼️ **Projekti esitamise ja alustamise kuupäev paigas**
+
+Backend (Node.js express)
+
+1. `npm init -y`, add `express`, `.gitignore`
+2. `nodemon` `morgan`
+3. `ES5 vs ES6`
+4. [Postman](https://www.postman.com/)
+5. `express.json()`
+6. `express routes`, `/controllers`, `exports.fnName` `CRUD`
+
+7. [What is MongoDB?](https://www.guru99.com/what-is-mongodb.html)
+8. Luua konto: [MongoDB](https://www.mongodb.com/)
+9. Täita küsimustik => Free Shared => Create => valida sobiv regioon => Create Cluster => Create User, My Local Environment, Add my current IP => Finish and Close => Go to Database
+10. Cluster0 => Connect => Connect your application => Add your connection string into your application code (copida kood) => Close
+11. `dotenv` => `.gitignore`, `mongoose`
+12. 
+```
+const uri = `mongodb+srv://${process.env.DB_USERNAME}:${process.env.DB_PASSWORD}...`
+mongoose
+  .connect(uri)
+  .then(() => console.log('Database connection established'))
+  .catch((e) => console.error(e))
+```
+
+13. `express-validator`
+
 # 23.09.2022
 
 ## Tunnis läbitud teemad
