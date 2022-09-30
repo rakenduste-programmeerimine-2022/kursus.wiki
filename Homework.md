@@ -18,7 +18,7 @@ Backend (Node.js express)
 9. Täita küsimustik => Free Shared => Create => valida sobiv regioon => Create Cluster => Create User, My Local Environment, Add my current IP => Finish and Close => Go to Database
 10. Cluster0 => Connect => Connect your application => Add your connection string into your application code (copida kood) => Close
 11. `dotenv` => `.gitignore`, `mongoose`
-12. 
+12. Muudke `uri`, seal on `...`, mis tuleb täiendada enda uri lõpuga, mida MongoDB-st saate
 ```
 const uri = `mongodb+srv://${process.env.DB_USERNAME}:${process.env.DB_PASSWORD}...`
 mongoose
