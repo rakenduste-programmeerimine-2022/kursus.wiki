@@ -27,7 +27,24 @@ mongoose
   .catch((e) => console.error(e))
 ```
 
-13. `express-validator`
+## Kodutöö
+### Lõpetada `cats controlleri` loogika
+1. Kirjutada ümber `update` endpoint, et leida esimene sobiv match ja kui see eksisteerib, siis uuendada ainult seda
+2. Kirjutada `delete` endpointi loogika
+
+### Lõpetada `dogs controlleri` loogika
+1. Kirjutada `update` endpointi loogika
+2. Kirjutada `delete` endpointi loogika
+
+### Luua sarnaselt uue TODO controller ja route-id
+1. Luua uus `route` `/routes` kaustas
+2. Kasutada uut loodud `route`-i `index`is
+3. Luua TODO `Schema` (kus on näiteks `title`, `date`, `importance` (numbrites) ja `completed`) ja `Model`
+4. Luua uus `controller` `/controllers` kaustas
+5. `Parameetrite` asemel kasutada `req.body`, kuna siis on võimalik loomisel saata terve objekt ja uuendamisel uuendada `completed` väärtust
+6. `Postman`iga proovida kõik endpointid läbi (CRUD)
+
+**👉 Tähtaeg 07.10.2021**
 
 # 23.09.2022
 
