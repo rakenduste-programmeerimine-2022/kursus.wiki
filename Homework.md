@@ -4,6 +4,10 @@
 
 ‼️ **Projekti esitamise ja alustamise kuupäev paigas**
 
+[Videosalvestus tunnist (30.09)](https://zoom.us/rec/share/IXPOkYUNUxVyDjkd_tfGDBAf6liqe6U1jMy887h_xxRxByVZ2tx-fr5U72lwWAUl.oKGFwXkpPq8BxPfp)
+
+Parool on saadetud ÕIS-i kaudu.
+
 Backend (Node.js express)
 
 1. `npm init -y`, add `express`, `.gitignore`
