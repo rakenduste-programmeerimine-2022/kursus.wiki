@@ -13,7 +13,12 @@
 4. Lisada `JWT` projekti, et `genereerida token` kui parool kattub ja saata tagasi kliendile token koos võimalike lisaandmetega (username, roll), aga mitte parool.
 5. Luua eraldi `protected route`-id, kus `middleware` -ga kontrollite, et kas `req.headers['authorization']` eksisteerib, kui eksisteerib, siis võtta token asukohalt `req.headers.authorization.split(' ')[1]` ehk mis ta teeb on, et `Authorization token` näeb välja nii: `Authorization: Bearer token`, ehk me splitime `"Bearer token"` ja võtame `"token"` osa. Selle saab `verify`-da ja kui erroreid ei viska, võib lisada juurde requestile ehk `req.user = payload` (see sama payload, mida me lõime kui genereerisime tokeni kasutaja sisse logimisel) ja siis kutsuda `next()`, et middleware annaks teatepulga edasi controllerile
 6. Lisada ka juurde nüüd `express-validator` -i checkid `body`-le, kasutada `validationit` ja `sanitizingut` vajadusel. Kindlasti tutvuda põhjalikult dokumentatsiooniga.
-7. Kunstlik eraldi näide, et luua seosed andmete vahel, et näiteks `User`, kes teeb mingisuguse `postituse`, et `id`-dega oleks võimalik läbi `populate` -i saada tagasi kõik andmed täiskujul (ehk kui otsida postitust, mis on tehtud teatud kasutaja ID poolt, et siis läbi populate-i saada tagasi kohe ühe päringuna ka kasutaja andmed) ja eraldi ka kommentaaride võimalus, mis seostab inimesi näiteks. Põhjus miks seda teeme on seepärast, et projektis võib suure tõenäosusega tekkida selline olukord, et seda vaja ja parem praegu läbi teha, kui siis õppida. 
+7. Kunstlik eraldi näide, et luua seosed andmete vahel, et näiteks `User`, kes teeb mingisuguse `postituse`, et `id`-dega oleks võimalik läbi `populate` -i saada tagasi kõik andmed täiskujul (ehk kui otsida postitust, mis on tehtud teatud kasutaja ID poolt, et siis läbi populate-i saada tagasi kohe ühe päringuna ka kasutaja andmed) ja eraldi ka kommentaaride võimalus, mis seostab inimesi näiteks. Põhjus miks seda teeme on seepärast, et projektis võib suure tõenäosusega tekkida selline olukord, et seda vaja ja parem praegu läbi teha, kui siis õppida.
+
+### Muudatused
+* `nodemon` `dependencite` alt `devDependencite` alla
+* `model` eraldi failis ja importida kontrollerisse, võib luua ka statics abifunktsioonid
+* `{ timestamps: true }` `schemasse` lisades lisab teie eest `createdAt` ja `updatedAt`, ehk kui salvestate või uuendate enda dokumenti, siis uuendatakse updatedAt automaatselt
 
 # 30.09.2022
 
