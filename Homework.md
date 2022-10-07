@@ -2,10 +2,18 @@
 
 ## Tunnis läbitud teemad
 
-* [JSON Web Tokens](https://www.npmjs.com/package/jsonwebtoken) - [example](https://www.bezkoder.com/wp-content/uploads/2020/02/node-js-mongodb-jwt-authentication-flow.png)
 * [bcrypt](https://www.npmjs.com/package/bcrypt)
+* [JSON Web Tokens](https://www.npmjs.com/package/jsonwebtoken) - [example](https://www.bezkoder.com/wp-content/uploads/2020/02/node-js-mongodb-jwt-authentication-flow.png)
 * [express-validator](https://www.npmjs.com/package/express-validator)
 * [Mongoose populate](https://mongoosejs.com/docs/populate.html)
+
+1. Luua `auth` `controller`, `routes` ja lülitada `index.js`-i
+2. Luua `signup`, mis võtab vastu `req.body` 'st `username` ja `password`i ja alguses võite salvestada `plaintext` kujul andmebaasi, et vaadata, kas töötab ja siis paigaldada ja kasutada `bcrypt` `hash`-imist.
+3. Luua `login`, mis võtab vastu `req body` 'st `username` ja `password`i ja kasutab `bcrypt` `compare`, kas parool kattub.
+4. Lisada `JWT` projekti, et `genereerida token` kui parool kattub ja saata tagasi kliendile token koos võimalike lisaandmetega (username, roll), aga mitte parool.
+5. Luua eraldi `protected route`-id, kus `middleware` -ga kontrollite, et kas `req.headers['authorization']` eksisteerib, kui eksisteerib, siis võtta token asukohalt `req.headers.authorization.split(' ')[1]` ehk mis ta teeb on, et `Authorization token` näeb välja nii: `Authorization: Bearer token`, ehk me splitime `"Bearer token"` ja võtame `"token"` osa. Selle saab `verify`-da ja kui erroreid ei viska, võib lisada juurde requestile ehk `req.user = payload` (see sama payload, mida me lõime kui genereerisime tokeni kasutaja sisse logimisel) ja siis kutsuda `next()`, et middleware annaks teatepulga edasi controllerile
+6. Lisada ka juurde nüüd `express-validator` -i checkid `body`-le, kasutada `validationit` ja `sanitizingut` vajadusel. Kindlasti tutvuda põhjalikult dokumentatsiooniga.
+7. Kunstlik eraldi näide, et luua seosed andmete vahel, et näiteks `User`, kes teeb mingisuguse `postituse`, et `id`-dega oleks võimalik läbi `populate` -i saada tagasi kõik andmed täiskujul (ehk kui otsida postitust, mis on tehtud teatud kasutaja ID poolt, et siis läbi populate-i saada tagasi kohe ühe päringuna ka kasutaja andmed) ja eraldi ka kommentaaride võimalus, mis seostab inimesi näiteks. Põhjus miks seda teeme on seepärast, et projektis võib suure tõenäosusega tekkida selline olukord, et seda vaja ja parem praegu läbi teha, kui siis õppida. 
 
 # 30.09.2022
 
