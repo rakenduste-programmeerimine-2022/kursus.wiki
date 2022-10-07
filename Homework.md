@@ -1,3 +1,12 @@
+# 07.10.2022
+
+## Tunnis läbitud teemad
+
+* [JSON Web Tokens](https://www.npmjs.com/package/jsonwebtoken) - [example](https://www.bezkoder.com/wp-content/uploads/2020/02/node-js-mongodb-jwt-authentication-flow.png)
+* [bcrypt](https://www.npmjs.com/package/bcrypt)
+* [express-validator](https://www.npmjs.com/package/express-validator)
+* [Mongoose populate](https://mongoosejs.com/docs/populate.html)
+
 # 30.09.2022
 
 ## Tunnis läbitud teemad
