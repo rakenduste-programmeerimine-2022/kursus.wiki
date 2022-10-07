@@ -2,6 +2,10 @@
 
 ## Tunnis läbitud teemad
 
+[Videosalvestus tunnist (07.10)](https://zoom.us/rec/share/VgxrdhZD10TCyIJPf-LoYBu3SGp8aBb18-Adx3hB39Lc7E2ozOldhhrEgWqASmh2.kknK_7nAfybms4nm)
+
+Parool on saadetud ÕIS-i kaudu.
+
 * [bcrypt](https://www.npmjs.com/package/bcrypt)
 * [JSON Web Tokens](https://www.npmjs.com/package/jsonwebtoken) - [example](https://www.bezkoder.com/wp-content/uploads/2020/02/node-js-mongodb-jwt-authentication-flow.png)
 * [express-validator](https://www.npmjs.com/package/express-validator)
@@ -19,6 +23,11 @@
 * `nodemon` `dependencite` alt `devDependencite` alla
 * `model` eraldi failis ja importida kontrollerisse, võib luua ka statics abifunktsioonid
 * `{ timestamps: true }` `schemasse` lisades lisab teie eest `createdAt` ja `updatedAt`, ehk kui salvestate või uuendate enda dokumenti, siis uuendatakse updatedAt automaatselt
+
+## Kodutöö
+* Lõpetada tunnitöö ja kindlasti teha järgmiseks korraks kõik valmis, sest siis lähme edasi FE-ga ja hakkame kuvama kõiki funktsionaalsuseid, mis meil siiani tehtud on.
+
+**👉 Tähtaeg 14.10.2021**
 
 # 30.09.2022
 
