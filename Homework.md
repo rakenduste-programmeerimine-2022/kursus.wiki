@@ -11,7 +11,7 @@ Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `bac
 
 * Integreerida TODO ja auth ehk:
 1. Lisada Login/Signup route-id ja lehed
-2. Luua eraldi ProtectedRoute
+2. Luua eraldi ProtectedRoute, mis vaatab, et kas kasutaja on authenticatetud, siis näidata `children` -eid, kui ei, siis näiteks `Redirect` -ida Login lehele.
 2. Lisada TODO leht - võimalustega lisada, muuta ja kustutada
 
 * Otsustasin lisada tagasi: Liigutada user/auth createContext, useState eraldi faili näiteks nimega `AuthProvider`, renderdada `.Provider` ja propsina kasutada `childrenit`, ehk seda oleks võimalik kasutada hiljem. AuthProviderit on võimalik siis App-i importida AuthProviderina ja kasutada ning useContexti Contexti saab kätte AuthProvideri seest.
