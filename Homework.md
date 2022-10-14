@@ -2,6 +2,8 @@
 
 ## Tunnis läbitud teemad
 
+Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `backend` ja VSCode-iga teha nad eraldi lahti ja panna käima ka eraldi.
+
 * useContext useri/authi jaoks App level
 * Form, useRef
 * Uurida [React Query](https://tanstack.com/query/v4) kohta
