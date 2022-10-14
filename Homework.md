@@ -7,12 +7,13 @@ Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `bac
 * useContext useri/authi jaoks App level
 * Lisada custom hook LocalStorage lugemise/salvestamise jaoks, kuna vaja andmeid persistida pärast refreshi
 * Form, useRef, useState ja useMemo
-* Uurida [React Query](https://tanstack.com/query/v4) ja [axios](https://www.npmjs.com/package/axios) kohta
+* Uurida [React Query](https://tanstack.com/query/v4) ja [axios](https://www.npmjs.com/package/axios) kohta ja kasutada enda projektis päringute tegemiseks. React Query on rohkem optional, kuid soovitatav, aga axios kindlasti teeb elu lihtsamaks.
 
 * Integreerida TODO ja auth ehk:
 1. Lisada Login/Signup route-id ja lehed
 2. Luua eraldi ProtectedRoute, mis vaatab, et kas kasutaja on authenticatetud, siis näidata `children` -eid, kui ei, siis näiteks `Redirect` -ida Login lehele.
-2. Lisada TODO leht - võimalustega lisada, muuta ja kustutada
+3. Lisada TODO leht - võimalustega lisada, muuta ja kustutada
+4. Tasub mõelda teha ka backendis muudatusi ja seostada TODO-d kasutaja id-ga. Võib lisada ka niiöelda globaalsed todo-d, eelpool mainitud kasutajapõhised või võib ka mõelda rolli/grupi põhiselt.
 
 * Otsustasin lisada tagasi: Liigutada user/auth createContext, useState eraldi faili näiteks nimega `AuthProvider`, renderdada `.Provider` ja propsina kasutada `childrenit`, ehk seda oleks võimalik kasutada hiljem. AuthProviderit on võimalik siis App-i importida AuthProviderina ja kasutada ning useContexti Contexti saab kätte AuthProvideri seest.
 
