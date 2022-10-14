@@ -4,7 +4,8 @@
 
 Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `backend` ja VSCode-iga teha nad eraldi lahti ja panna käima ka eraldi.
 
-* useContext useri/authi jaoks App level (lisada ka hiljem custom hook LocalStorage-sse salvestamine, kuna vaja persistida andmeid pärast refreshi)
+* useContext useri/authi jaoks App level
+* Lisada custom hook LocalStorage lugemise/salvestamise jaoks, kuna vaja andmeid persistida pärast refreshi
 * Form, useRef, useState ja useMemo
 * Uurida [React Query](https://tanstack.com/query/v4) ja [axios](https://www.npmjs.com/package/axios) kohta
 
