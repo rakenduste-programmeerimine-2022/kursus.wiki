@@ -5,14 +5,14 @@
 Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `backend` ja VSCode-iga teha nad eraldi lahti ja panna käima ka eraldi.
 
 * useContext useri/authi jaoks App level
-* Form, useRef
+* Form, useRef ja useState
 * Uurida [React Query](https://tanstack.com/query/v4) kohta
-* uurida [axios](https://www.npmjs.com/package/axios) kohta
+* Uurida [axios](https://www.npmjs.com/package/axios) kohta
 
 * Integreerida TODO ja auth ehk:
 1. Lisada Login/Signup/auth route-id ja lehed
 2. Lisada TODO leht - võimalustega lisada, muuta ja kustutada
-* Liigutada auth custom hooks-iga eraldi
+* Liigutada auth custom auth hookina eraldi
 
 # 07.10.2022
 
