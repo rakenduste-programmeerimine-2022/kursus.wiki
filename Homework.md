@@ -12,8 +12,6 @@ Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `bac
 1. Lisada Login/Signup/auth route-id ja lehed
 2. Lisada TODO leht - võimalustega lisada, muuta ja kustutada
 
-* Liigutada Auth custom auth hookina eraldi
-
 **Lisa**:
 * Kui on ressurssi, soovitan uurida ja kasutada Graph QL-i - [Apollo GraphQL](https://www.apollographql.com/docs/). Serveri poole pealt saab kasutada [apollo-server-express](https://www.npmjs.com/package/apollo-server-express).
 * Hea võimalus notificationitena kasutada [MUI Snackbar](https://mui.com/material-ui/react-snackbar/) või ka kasutada lisaks [React-Toastify](https://www.npmjs.com/package/react-toastify)
