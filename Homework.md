@@ -1,3 +1,17 @@
+# 14.10.2022
+
+## Tunnis läbitud teemad
+
+* useContext useri/authi jaoks App level
+* Form, useRef
+* Uurida [React Query](https://tanstack.com/query/v4) kohta
+* uurida [axios](https://www.npmjs.com/package/axios) kohta
+
+* Integreerida TODO ja auth ehk:
+1. Lisada Login/Signup/auth route-id ja lehed
+2. Lisada TODO leht - võimalustega lisada, muuta ja kustutada
+* Liigutada auth custom hooks-iga eraldi
+
 # 07.10.2022
 
 ## Tunnis läbitud teemad
