@@ -10,8 +10,11 @@ Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `bac
 * Uurida [React Query](https://tanstack.com/query/v4) ja [axios](https://www.npmjs.com/package/axios) kohta
 
 * Integreerida TODO ja auth ehk:
-1. Lisada Login/Signup/auth route-id ja lehed
+1. Lisada Login/Signup route-id ja lehed
+2. Luua eraldi ProtectedRoute
 2. Lisada TODO leht - võimalustega lisada, muuta ja kustutada
+
+* Otsustasin lisada tagasi: Liigutada user/auth createContext, useState eraldi faili näiteks nimega `AuthProvider`, renderdada `.Provider` ja propsina kasutada `childrenit`, ehk seda oleks võimalik kasutada hiljem. AuthProviderit on võimalik siis App-i importida AuthProviderina ja kasutada ning useContexti Contexti saab kätte AuthProvideri seest.
 
 **Lisa**:
 * Kui on ressurssi, soovitan uurida ja kasutada Graph QL-i - [Apollo GraphQL](https://www.apollographql.com/docs/). Serveri poole pealt saab kasutada [apollo-server-express](https://www.npmjs.com/package/apollo-server-express).
