@@ -4,15 +4,19 @@
 
 Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `backend` ja VSCode-iga teha nad eraldi lahti ja panna käima ka eraldi.
 
-* useContext useri/authi jaoks App level
-* Form, useRef ja useState
-* Uurida [React Query](https://tanstack.com/query/v4) kohta
-* Uurida [axios](https://www.npmjs.com/package/axios) kohta
+* useContext useri/authi jaoks App level (lisada ka hiljem custom hook LocalStorage-sse salvestamine, kuna vaja persistida andmeid pärast refreshi)
+* Form, useRef, useState ja useMemo
+* Uurida [React Query](https://tanstack.com/query/v4) ja [axios](https://www.npmjs.com/package/axios) kohta
 
 * Integreerida TODO ja auth ehk:
 1. Lisada Login/Signup/auth route-id ja lehed
 2. Lisada TODO leht - võimalustega lisada, muuta ja kustutada
-* Liigutada auth custom auth hookina eraldi
+
+* Liigutada Auth custom auth hookina eraldi
+
+**Lisa**:
+* Kui on ressurssi, soovitan uurida ja kasutada Graph QL-i - [Apollo GraphQL](https://www.apollographql.com/docs/). Serveri poole pealt saab kasutada [apollo-server-express](https://www.npmjs.com/package/apollo-server-express).
+* Hea võimalus notificationitena kasutada [MUI Snackbar](https://mui.com/material-ui/react-snackbar/) või ka kasutada lisaks [React-Toastify](https://www.npmjs.com/package/react-toastify)
 
 # 07.10.2022
 
