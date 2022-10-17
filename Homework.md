@@ -2,6 +2,8 @@
 
 ## Tunnis läbitud teemad
 
+[Videosalvestus tunnist (14.10)](https://zoom.us/rec/share/G2KlCVoILE3qTFVYwqGJpVr3h_lXjr_JPRxPqzBvaztsSzDtELxKpj67iLcplLQy.R4uXYbC2TfaQGLcs)
+
 Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `backend` ja VSCode-iga teha nad eraldi lahti ja panna käima ka eraldi.
 
 * useContext useri/authi jaoks App level
@@ -20,6 +22,11 @@ Tänases tunnis kopeerida eelmistest kordadest kausta nii `frontend` kui ka `bac
 **Lisa**:
 * Kui on ressurssi, soovitan uurida ja kasutada Graph QL-i - [Apollo GraphQL](https://www.apollographql.com/docs/). Serveri poole pealt saab kasutada [apollo-server-express](https://www.npmjs.com/package/apollo-server-express).
 * Hea võimalus notificationitena kasutada [MUI Snackbar](https://mui.com/material-ui/react-snackbar/) või ka kasutada lisaks [React-Toastify](https://www.npmjs.com/package/react-toastify)
+
+## Kodutöö
+* Lõpetada tunnitöö ja kindlasti olla veendunud, et kõik punktid on läbi tehtud ja nendest aru saadud.
+
+**👉 Tähtaeg 21.10.2021**
 
 # 07.10.2022
 
