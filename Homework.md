@@ -2,10 +2,12 @@
 
 Tunni ajal arutame ainult projektide vajadusi ja kuidas edukalt jätkata ning jääb iseseisvaks uurimiseks:
 
-1. Deployment (juurutamine) ehk teil oleks võimalik oma faile ka internetti panna. Võite leida ka enda alternatiivi, aga uurimiseks on head võimalused [Netlify](https://www.netlify.com/), [Cyclic](https://www.cyclic.sh/), [Railway](Railway), [Fly.io](https://fly.io/). Leides deploy keskkonna, on vaja lugeda nende võimaluste kohta, et oleks võimalik frontend ja backend seal deployda. Võimalik on ka backend eraldi teises kohas. Netlify puhul näiteks on vaja backendi veidi muuta cloud functionite kujule. Isiklikult kasutaksin järgmise projekti jaoks kas Netlify või [Firebase](https://firebase.google.com/) 
-2. State management - [react-redux](https://www.npmjs.com/package/react-redux)
+[Videosalvestus tunnist (21.10)](https://zoom.us/rec/share/2xRD8bDMFDttMV8kCRzBCnUZ4mHElLDKdnAn3XWiKmcJzwpaKtWYbJU9vS77EoM_.xSCikncZpgJ6yrlU)
 
-... veel lisan juurde punkte, ÕIS teates kirjutan, kui valmis.
+Parool on saadetud ÕIS-i kaudu.
+
+1. Deployment (juurutamine) ehk teil oleks võimalik oma faile ka internetti panna. Võite leida ka enda alternatiivi, aga uurimiseks on head võimalused [Netlify](https://www.netlify.com/), [Cyclic](https://www.cyclic.sh/), [Railway](Railway), [Fly.io](https://fly.io/). Leides deploy keskkonna, on vaja lugeda nende võimaluste kohta, et oleks võimalik frontend ja backend seal deployda. Võimalik on ka backend eraldi teises kohas. Netlify puhul näiteks on vaja backendi veidi muuta cloud functionite kujule. Isiklikult kasutaksin järgmise projekti jaoks kas Netlify või [Firebase](https://firebase.google.com/) 
+2. State management - [react-redux](https://www.npmjs.com/package/react-redux), [react-easy-state](https://www.npmjs.com/package/@risingstack/react-easy-state), [mobx-react](https://www.npmjs.com/package/mobx-react) või Reacti enda `useContext` ja `useState`/`useReducer` hooke.
 
 # 14.10.2022
 
